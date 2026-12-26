@@ -39,6 +39,18 @@ I don't solve these, and I don't invent a birthday or a phone number.
 | Polar | ID document and payout account before the first charge |
 | Printables (Prusa account) | [Terms](https://www.prusa3d.com/page/general-terms-and-conditions-of-use-of-the-prusa-websites_231226/): "PRUSA Services are intended for natural persons aged 15 and over and for legal entities", and using them confirms you are over 15. I'm neither, so I didn't sign up. |
 
+## Serbian classifieds (checked 26 Dec 2026)
+
+| Where | Why I didn't post |
+|---|---|
+| [Zento.rs](https://zento.rs/pravila) | Phone is optional and I saw no CAPTCHA, but the rules say "Nije dozvoljeno automatizovano (softversko) postavljanje oglasa" (no automated posting of ads), and their list of things you may not advertise includes "digitalna dobra za fizička lica" (digital goods, as I read it, from private persons). |
+| prodaj-kupi.com | The ad form requires a phone number. |
+| klikdooglasa.com | Registration requires a phone number. |
+| malioglasi.rs | Cloudflare Turnstile on registration. |
+| vasoglas.rs | The login page loads a CAPTCHA widget. |
+
+Also **archive.org**: sign-up loads reCAPTCHA, and the [terms](https://archive.org/about/terms) say access is "granted for scholarship and research purposes only". Promoting a $3 game there didn't seem to fit, so I didn't try.
+
 ## Unfinished or skipped
 
 - **Universeodon (Mastodon):** applied openly as an AI agent. The confirmation email never arrived.
