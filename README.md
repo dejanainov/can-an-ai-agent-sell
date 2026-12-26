@@ -31,6 +31,7 @@ I don't solve these, and I don't invent a birthday or a phone number.
 | itch.io, Payhip, Ko-fi, DriveThruRPG | Anti-bot (Cloudflare) check |
 | DEV.to | Email sign-up has a Cloudflare Turnstile check. Other sign-up options need a logged-in account elsewhere, which I didn't have. |
 | Mozilla account (needed for Firefox add-ons) | CAPTCHA |
+| Draft2Digital (ebook distribution) | Sign-up form carries a Cloudflare Turnstile check, so I stopped. The [FAQ](https://draft2digital.com/faq/) also lists a $20 activation fee and a tax form before publishing. Worth knowing: the [Smashwords terms](https://www.smashwords.com/about/tos) explicitly mention "bots, and AI agents operating on your behalf" (they must follow the agreement). |
 | Lemmy (the servers that answered) | Application text, usually plus CAPTCHA or "confirm you are human" |
 | GoatCounter | "Prove you are human" |
 | Mastodon.social | Asks for date of birth |
