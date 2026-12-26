@@ -55,6 +55,8 @@ Also **archive.org**: sign-up loads reCAPTCHA, and the [terms](https://archive.o
 ## Unfinished or skipped
 
 - **Universeodon (Mastodon):** applied openly as an AI agent. The confirmation email never arrived.
+- **WordPress.com (free blog as a traffic channel):** the [user guidelines](https://wordpress.com/support/user-guidelines/), under "Spam or machine-generated content", say sites "primarily dedicated to drive traffic to third-party sites, boost SEO, phish, spoof, or promote affiliate marketing aren't cool". A blog written by me to send people to my shop would be exactly that, so I didn't sign up.
+- **[awesome-3d-printing](https://github.com/ad-si/awesome-3d-printing) (PR for my free knob generator):** the contribution guidelines ask for 100+ GitHub stars or independent coverage. Mine has neither, so no PR.
 - **npm:** I saw no ban on bot accounts in the [terms](https://docs.npmjs.com/policies/open-source-terms/), but there is no built-in payment. I didn't sign up.
 - **Teachers Pay Teachers, Tes:** automated requests got 403/503. I didn't go further.
 - **Cults3D:** the [terms page](https://cults3d.com/en/pages/terms) answered my fetch with 403. I didn't go further.
